@@ -1,0 +1,812 @@
+[
+ {
+  "date": "2027-01-02",
+  "title": "January 2, 2027: US and Israel renew strikes on Iran; Iran fires on Israel and Gulf states",
+  "summary": "The United States and Israel renew major strikes on Iran and Iran retaliates across the region, the New Year truce in Ukraine ends, and a deep dive looks at what it means for the Gulf, Lebanon, Gaza, Yemen and Syria.",
+  "file": "sm-morning-world-briefing-2027-01-02.mp3",
+  "page": "2027-01-02.html",
+  "guid": "sm-morning-world-briefing-2027-01-02",
+  "bytes": 5351085,
+  "duration": 446,
+  "pubDate": "Sat, 02 Jan 2027 05:00:00 -0600",
+  "sources": [
+   [
+    "CBS News: US and Israel launch renewed strikes on Iran",
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   ],
+   [
+    "Axios: US and Israel launch major strikes against Iran",
+    "https://axios.com/2027/01/01/us-strikes-iran-major-combat"
+   ],
+   [
+    "Al Jazeera: Iran attacks Gulf nations in response to US-Israel strikes",
+    "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+   ],
+   [
+    "The Standard / AFP: Middle East war reignites",
+    "https://www.thestandard.com.hk/world/article/352906/Middle-East-war-reignites-with-major-US-Israeli-strikes-Iran-retaliation"
+   ],
+   [
+    "ABC News (Australia): Iran live updates",
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+   ],
+   [
+    "Al Arabiya: International reactions to renewed strikes on Iran",
+    "https://english.alarabiya.net/News/middle-east/2027/01/02/china-condemns-usisraeli-strikes-on-iran-calls-for-immediate-halt"
+   ],
+   [
+    "The National: Oil prices expected to surge after latest strikes",
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   ],
+   [
+    "The Journal / AFP: New Year truce between Ukraine and Russia ends",
+    "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
+   ],
+   [
+    "LB.ua: Russia attacks Ukraine overnight",
+    "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+   ],
+   [
+    "CBS News: Death toll in Kashmir avalanche rises to 72",
+    "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+   ],
+   [
+    "allAfrica / RFI: DR Congo and Kabila's rebels begin month of truce",
+    "https://allafrica.com/stories/202701010195.html"
+   ],
+   [
+    "Euronews: Cuba calls drones targeted in US strikes \"purely defensive\"",
+    "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
+   ],
+   [
+    "NewsGram: Omar Abdullah orders inquiry into mitigation work delays",
+    "https://www.newsgram.com/jammu/2027/01/02/jammu-kashmir-gurez-avalanche-72-dead"
+   ],
+   [
+    "Eurasia Review / UN News: UN chief urges all sides to honor one-month pause in DR Congo",
+    "https://www.eurasiareview.com/02012027-dr-congo-un-chief-urges-all-sides-to-honor-one-month-humanitarian-pause/"
+   ],
+   [
+    "PBS / AP: Cuba signals potential for dialogue after US strikes",
+    "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+   ],
+   [
+    "Weather Channel: Rose Bowl game postponed to Saturday",
+    "https://weather.com/2027/01/01/news/weather/rose-parade-postponed-moved-to-saturday"
+   ],
+   [
+    "CBS Los Angeles: Massive storm ramps up in Southern California",
+    "https://www.cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1/"
+   ],
+   [
+    "OPB / AP: US and Israel launch new joint strikes, and other Mideast news",
+    "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+   ],
+   [
+    "Al Jazeera: As US, Israel resume strikes on Iran, what happens next?",
+    "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next"
+   ],
+   [
+    "The National: Panicked residents clog roads out of southern Lebanon",
+    "https://www.thenationalnews.com/news/mena/2027/01/02/panicked-residents-clog-roads-out-of-southern-lebanon-and-beirut-after-fresh-us-israeli-attacks-on-iran/"
+   ],
+   [
+    "Arab News / AFP: Any attack from Lebanon will meet \"severe response\", Israeli official says",
+    "https://www.arabnews.com/middle-east/any-attack-from-lebanon-will-be-met-with-severe-response-israeli-military-official-3018551"
+   ],
+   [
+    "Al Jazeera: Hezbollah commander's killing thrusts Lebanon into uncertainty",
+    "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty"
+   ],
+   [
+    "Euronews: Israeli strikes across Gaza kill 18 Palestinians",
+    "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+   ],
+   [
+    "Arab News / AFP: Israel gives Board of Peace until April to disarm Hamas",
+    "https://www.arabnews.jp/en/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza-3002169"
+   ],
+   [
+    "Jerusalem Post: Hamas Cairo talks test Gaza timeline",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919619"
+   ],
+   [
+    "Al Jazeera: Government accuses Houthis of shelling mosque in Taiz",
+    "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz"
+   ],
+   [
+    "Gulf News: Saudi-Houthi conflict: can Ramadan bring a ceasefire?",
+    "https://gulfnews.com/world/gulf/saudi/saudi-houthi-conflict-can-ramadan-bring-a-ceasefire-1.500800007"
+   ],
+   [
+    "Jerusalem Post: Syrian president wants security negotiations resumed",
+    "https://www.jpost.com/middle-east/article-920012"
+   ],
+   [
+    "Arab News / AFP: Syria president waiting for new Israeli government on security deal",
+    "https://www.arabnews.com/middle-east/syria-president-says-waiting-for-new-israeli-government-on-security-deal-3015340"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "title": "January 1, 2027: Trump says no Iran strikes imminent; New Year truce in Ukraine nears its end",
+  "summary": "World headlines from Iran, Canada, Kashmir, Cuba, Gaza, China and California, and a deep dive on the state of the war in Ukraine.",
+  "file": "sm-morning-world-briefing-2027-01-01.mp3",
+  "page": "2027-01-01.html",
+  "guid": "sm-morning-world-briefing-2027-01-01",
+  "bytes": 5391981,
+  "duration": 449,
+  "pubDate": "Fri, 01 Jan 2027 05:00:00 -0600",
+  "sources": [
+   [
+    "The National: Trump coy about renewed strikes on \"misbehaving\" Iran",
+    "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+   ],
+   [
+    "Times of Israel: Trump says \"no decisions yet\" on striking Iran",
+    "https://timesofisrael.com/liveblog_entry/trump-reportedly-says-no-decisions-yet-on-striking-iran-as-israeli-security-cabinet-meets"
+   ],
+   [
+    "The Week: Two Indian seafarers missing after projectile strikes oil tanker",
+    "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+   ],
+   [
+    "RFE/RL: Ukraine, Russia allege truce violations as New Year arrives",
+    "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+   ],
+   [
+    "Irish Times: Trump raises US auto tariffs on Canada",
+    "https://www.irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation/"
+   ],
+   [
+    "Euronews / AP: Search underway after avalanche buries village in Kashmir",
+    "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+   ],
+   [
+    "The Tribune / ANI: Trump says \"all options are open\" regarding Cuba",
+    "https://www.tribuneindia.com/news/usa-news/trump-says-all-options-are-open-regarding-cuba-after-claiming-ongoing-backchannel-talks"
+   ],
+   [
+    "Arab News / AFP: Israel gives Board of Peace until April to disarm Hamas in Gaza",
+    "https://www.arabnews.com/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza-3018442"
+   ],
+   [
+    "Eastern Herald: Xi Jinping's 2027 New Year message",
+    "https://easternherald.com/2026/12/31/xi-jinping-2027-new-year-message-party-congress-taiwan/"
+   ],
+   [
+    "Weather Channel: California storm brings high flood risk for LA",
+    "https://weather.com/2027/01/01/forecast/regional/california-storm-new-years-flood-danger"
+   ],
+   [
+    "Euromaidan Press: New Year truce halts long-range strikes but not fighting at the front",
+    "https://euromaidanpress.com/2027/01/01/new-year-truce-halts-long-range-strikes-on-ukraine-but-not-fighting-at-the-front-and-six-civilians-have-died/"
+   ],
+   [
+    "Al Jazeera: New Ukraine peace talks possible in January, Kremlin says",
+    "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+   ],
+   [
+    "ABC News (Australia): Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+    "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+   ],
+   [
+    "Free Press Kashmir: Gurez avalanche death toll climbs to 42",
+    "https://freepresskashmir.news/2027/01/01/gurez-avalanche-death-toll-climbs-to-42-cm-omar-to-conduct-aerial-survey-of-affected-village/"
+   ],
+   [
+    "Yahoo News: Live updates on the US strike on Cuba",
+    "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+   ],
+   [
+    "The New Arab: Israel issues ultimatum to Board of Peace to disarm Hamas",
+    "https://www.newarab.com/news/israel-issues-ultimatum-board-peace-disarm-hamas"
+   ],
+   [
+    "Chinese government: Full text of President Xi Jinping's 2027 New Year message",
+    "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html"
+   ],
+   [
+    "ABC7 Los Angeles: Southern California storm live updates",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+   ],
+   [
+    "Defense Post / AFP: Kremlin says new round of Ukraine talks could be held in Abu Dhabi",
+    "https://thedefensepost.com/2026/12/31/kremlin-says-new-round-of-ukraine-talks-could-be-held-in-abu-dhabi-in-january/"
+   ],
+   [
+    "Defense News / Reuters: Zelenskyy says he would be willing to step down if Russia ends the war",
+    "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/"
+   ],
+   [
+    "Meduza: How the war changed in 2026",
+    "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia"
+   ],
+   [
+    "The Insider: Russia's 2026 losses and territorial gains",
+    "https://theins.press/en/politics/301260"
+   ],
+   [
+    "Meduza: Putin's New Year address",
+    "https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address"
+   ],
+   [
+    "Yahoo News: Zelenskyy's New Year address",
+    "https://www.yahoo.com/news/world/articles/zelenskyy-wishes-ukrainians-happy-ukraine-214500776.html"
+   ],
+   [
+    "Open Magazine: 1,400 prisoners swapped as New Year truce frays",
+    "https://openthemagazine.com/world/russia-ukraine-war-1400-prisoners-swapped-as-new-year-2027-truce-frays-why-no-peace-deal"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "title": "December 31, 2026: Trump weighs new Iran strikes; Russia and Ukraine begin New Year truce",
+  "summary": "Reports that the US is weighing new strikes on Iran, a New Year truce between Russia and Ukraine, a missile fired toward Riyadh, Cuba's response to US strikes, and a deep dive on the war in Iran.",
+  "file": "sm-morning-world-briefing-2026-12-31.mp3",
+  "page": "2026-12-31.html",
+  "guid": "sm-morning-world-briefing-2026-12-31",
+  "bytes": 5600781,
+  "duration": 467,
+  "pubDate": "Thu, 31 Dec 2026 05:00:00 -0600",
+  "sources": [
+   [
+    "Reuters / Arab News: Trump mulling new attacks on Iran, Axios and NYT report",
+    "https://arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352"
+   ],
+   [
+    "Axios: Trump meets with national security team to weigh fresh strikes on Iran",
+    "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+   ],
+   [
+    "ITV News / AP: Russia and Ukraine enter 2-day New Year ceasefire",
+    "https://www.itv.com/news/2026-12-31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners"
+   ],
+   [
+    "Moscow Times: Russian army accuses Ukraine of violating New Year's ceasefire",
+    "https://themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"
+   ],
+   [
+    "Defense Post: Saudi-led coalition says it intercepted Houthi missile fired at Riyadh",
+    "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/"
+   ],
+   [
+    "SRN News / Reuters: Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
+    "https://srnnews.com/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha/"
+   ],
+   [
+    "ABC News (Australia): Cuban president vows country will not 'kneel'",
+    "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+   ],
+   [
+    "Yahoo News / BBC: Bishop says more than 30 Christians beheaded in Mozambique",
+    "https://www.yahoo.com/news/world/articles/bishop-says-more-30-christians-150433735.html"
+   ],
+   [
+    "SRN News / Reuters: Trump ends Rwanda and South Africa's beneficiary trade status",
+    "https://srnnews.com/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1/"
+   ],
+   [
+    "Euronext: World shares stay down after Fed minutes, oil drops",
+    "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+   ],
+   [
+    "Bakersfield Now: Powerful California storms force historic Rose Parade postponement",
+    "https://bakersfieldnow.com/news/nation-world/rose-parade-faces-historic-delay-as-powerful-storms-lash-california"
+   ],
+   [
+    "Business Standard / New York Times: Trump weighs fresh major strikes on Iran amid stalled diplomatic efforts",
+    "https://www.business-standard.com/world-news/trump-weighs-fresh-major-strikes-on-iran-amid-stalled-diplomatic-efforts-126123100112_1.html"
+   ],
+   [
+    "CBS News / AP: Ukraine and Russia begin New Year ceasefire after prisoner swap",
+    "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+   ],
+   [
+    "Kayhan Life / Reuters: Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+    "https://kayhanlife.com/news/iran/iran-aligned-houthis-threaten-riyadh-commercial-tower-as-saudi-arabia-intercepts-missile/"
+   ],
+   [
+    "Latin Times: Houthi officials say at least 37 killed in strike on Mocha; Saudi-backed officials deny targeting civilians",
+    "https://www.latintimes.com/yemen-mocha-strike-death-toll-houthi-saudi-arabia-603693"
+   ],
+   [
+    "Channels Television: US calls on Americans to consider leaving Cuba",
+    "https://www.channelstv.com/2026/12/31/us-calls-on-americans-to-consider-leaving-cuba/"
+   ],
+   [
+    "Dakota News Now / AP: Trump formally notifies Congress of Cuba strikes",
+    "https://www.dakotanewsnow.com/2026/12/31/trump-has-formally-notified-congress-cuba-strikes-calls-attack-limited-measured-planned/"
+   ],
+   [
+    "Defense Post: Mozambique bishops say 34 abducted worshippers found beheaded in Niassa",
+    "https://thedefensepost.com/2026/12/29/mozambique-worshippers-beheaded-niassa/"
+   ],
+   [
+    "Citizen Digital / AFP: Trump removes South Africa, Rwanda from Africa trade deal",
+    "https://citizen.digital/article/trump-removes-south-africa-rwanda-from-africa-trade-deal-n396363"
+   ],
+   [
+    "Yahoo Finance: Stocks fall as Fed minutes bolster chances of 2027 rate hikes",
+    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+   ],
+   [
+    "The National: Iran holds funerals for two scientists it claims Israel assassinated",
+    "https://www.thenationalnews.com/news/gulf/2026/12/31/iran-holds-funerals-for-two-scientists-it-claims-israel-assassinated/"
+   ],
+   [
+    "Gulf News: Trump weighs new Iran strikes; blast heard in Riyadh",
+    "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+   ],
+   [
+    "Iran International: Iran rejects US terms for direct talks",
+    "https://www.iranintl.com/en/202612285828"
+   ],
+   [
+    "Iran International: Live updates, December 31",
+    "https://www.iranintl.com/en/liveblog/202612267802"
+   ],
+   [
+    "EA WorldView: Vance and Bessent seek talks with Tehran",
+    "https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran/"
+   ],
+   [
+    "gCaptain: US destroys another Iranian mine-laying drone",
+    "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+   ],
+   [
+    "Wikipedia: Casualties of the 2026 Iran war",
+    "https://en.wikipedia.org/wiki/Casualties_of_the_2026_Iran_war"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "title": "December 30, 2026: US and Cuba at odds over talks; Russia strikes Ukraine before truce",
+  "summary": "The aftermath of the US strikes on Cuba, a Russian attack on Ukraine hours before a New Year truce, tanker incidents near Hormuz, the Saudi-Houthi conflict, Bangladesh, Germany and Nigeria, plus a deep dive on Asia: Taiwan and chips, North Korea, Japan, South Korea and Southeast Asia.",
+  "file": "sm-morning-world-briefing-2026-12-30.mp3",
+  "page": "2026-12-30.html",
+  "guid": "sm-morning-world-briefing-2026-12-30",
+  "bytes": 5450445,
+  "duration": 454,
+  "pubDate": "Wed, 30 Dec 2026 05:00:00 -0600",
+  "sources": [
+   [
+    "Brussels Signal: Trump pledges a free Cuba and hails talks Havana says never took place",
+    "https://brusselssignal.eu/2026/12/trump-pledges-a-free-cuba-and-hails-talks-havana-says-never-took-place/"
+   ],
+   [
+    "CBS News: Cuba live updates",
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+   ],
+   [
+    "Al Jazeera: UN Security Council members spar over US strike on Cuba",
+    "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+   ],
+   [
+    "Al Jazeera: US strikes Cuba live, December 30",
+    "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+   ],
+   [
+    "KSAT / AP: Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+    "https://www.ksat.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+   ],
+   [
+    "Yahoo News / Reuters: Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+    "https://www.yahoo.com/news/articles/russia-launches-around-55-missiles-095413839.html"
+   ],
+   [
+    "Kyiv Independent: Russia targets Kyiv hours before New Year's ceasefire",
+    "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+   ],
+   [
+    "My.ua: 8 killed, 56 injured across Ukraine",
+    "https://my.ua/en/news/cluster/2026-12-30-russian-attacks-cut-power-heating-and-water-hours-before-new-year-s-ceasefire-as-8-killed-56-injured-across-ukraine"
+   ],
+   [
+    "Al Jazeera: Russian attacks on Ukraine trap miners underground",
+    "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+   ],
+   [
+    "ABC News (Australia): Russia and Ukraine to hold prisoner swap",
+    "https://abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+   ],
+   [
+    "Gulf News: US-Iran war, key updates (Dec. 30)",
+    "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+   ],
+   [
+    "OilPrice: Iran says two more oil tankers explode near the Strait of Hormuz",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+   ],
+   [
+    "Al Jazeera: Iran war live, December 30",
+    "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+   ],
+   [
+    "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+   ],
+   [
+    "Asharq Al-Awsat: Coalition destroys Houthi drones and missiles fired at Saudi Arabia",
+    "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation"
+   ],
+   [
+    "KFGO / Reuters: Bangladesh launches security crackdown after Hasina's failed return",
+    "https://kfgo.com/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india/"
+   ],
+   [
+    "Al Jazeera: India says Hasina wants to return voluntarily",
+    "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+   ],
+   [
+    "Kathmandu Post / Reuters: German police suspect blast that killed eight was deliberate",
+    "https://kathmandupost.com/world/2026/12/30/german-police-suspect-blast-that-killed-eight-was-deliberate"
+   ],
+   [
+    "Yahoo News / Euronews: German building collapse death toll rises to eight",
+    "https://au.news.yahoo.com/german-building-collapse-death-toll-072255674.html"
+   ],
+   [
+    "Yahoo News / Al Jazeera: Gunmen kill at least 21 in Nigeria's northwest",
+    "https://www.yahoo.com/news/world/articles/gunmen-kill-least-21-nigeria-230108049.html"
+   ],
+   [
+    "Taipei Times: World News Quick Take",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+   ],
+   [
+    "Al Jazeera: Trump snubs AI chip curbs, calls Taiwan part of China",
+    "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+   ],
+   [
+    "Focus Taiwan: \"Taiwan is Taiwan,\" Lai and Cho reiterate",
+    "https://focustaiwan.tw/politics/202612290005"
+   ],
+   [
+    "Clash Report: China restates Taiwan claim after Trump remark",
+    "https://clashreport.com/world/articles/china-restates-taiwan-claim-urges-u-s-prudence-after-trump-remark-hs6jugeusua"
+   ],
+   [
+    "Mining.com.au: China considers wider rare earth export ban",
+    "https://mining.com.au/china-considers-rare-earth-export-ban-amid-us-chip-dispute/"
+   ],
+   [
+    "Nippon.com / Jiji Press: Kim Jong Un calls Japan biggest threat in Northeast Asia",
+    "https://www.nippon.com/en/articles/-/59677"
+   ],
+   [
+    "The Pioneer: Kim Jong Un condemns US actions, vows nuclear expansion",
+    "https://dailypioneer.com/world/kim-jong-un-condemns-us-cuba-nuclear-arsenal-expansion"
+   ],
+   [
+    "Bytes Europe: Kim Jong-un condemns US Cuba strikes, touts Trump ties",
+    "https://www.byteseu.com/2615643/"
+   ],
+   [
+    "Al Jazeera: What's in Japan's new national security strategy?",
+    "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
+   ],
+   [
+    "Arab News: South Korean parliament approves expanded naval mission near Hormuz",
+    "https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232"
+   ],
+   [
+    "The Star / Bernama: Cambodia, Thailand agree to maintain dialogue",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/cambodia-thailand-agree-to-maintain-dialogue-ease-border-tensions"
+   ],
+   [
+    "Tafs: Thailand and Cambodia agree to strengthen ceasefire at talks in Guilin",
+    "https://tafs.uz/en/2026/12/29/thailand-and-cambodia-agree-to-strengthen-ceasefire-at-talks-in-guilin"
+   ],
+   [
+    "RFA: Myanmar junta's peace talks face skepticism",
+    "https://www.rfa.org/english/myanmar/2026/12/30/myanmar-junta-peace-talk-skepticism/"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "title": "December 29, 2026: Cuba cuts ties with the US; two tankers hit near Hormuz",
+  "summary": "Cuba breaks off relations with Washington after US air strikes, two tankers are hit near the Strait of Hormuz, and a deep dive on Europe looks at the EU's response to Washington, its relations with Moscow, and political change in Serbia, Belgium and France.",
+  "file": "sm-morning-world-briefing-2026-12-29.mp3",
+  "page": "2026-12-29.html",
+  "guid": "sm-morning-world-briefing-2026-12-29",
+  "bytes": 5579757,
+  "duration": 465,
+  "pubDate": "Tue, 29 Dec 2026 05:00:00 -0600",
+  "sources": [
+   [
+    "Al Jazeera: Cuba cuts diplomatic ties with US after attack",
+    "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+   ],
+   [
+    "PBS NewsHour: What we know about the US military strike on Cuba",
+    "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+   ],
+   [
+    "ABC News (Australia): Live coverage, US strikes on Cuba",
+    "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+   ],
+   [
+    "Arab News: UN Security Council to hold emergency meeting on Cuba",
+    "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"
+   ],
+   [
+    "Gulf News: US/Israel-Iran war, key updates (Dec. 29)",
+    "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+   ],
+   [
+    "West Hawaii Today / Reuters: Iran says no talks with US unless sanctions lifted",
+    "https://www.westhawaiitoday.com/2026/12/29/nation-world-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended/"
+   ],
+   [
+    "Al Jazeera: Iran war live, December 29",
+    "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+   ],
+   [
+    "LB.ua: Russia attacks Ukraine with 169 drones overnight",
+    "https://en.lb.ua/news/2026/12/29/56686_russia_attacks_ukraine_169.html"
+   ],
+   [
+    "Al Jazeera / AP / Reuters: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+   ],
+   [
+    "Kyiv Post: New Year ceasefire set to begin December 30",
+    "https://www.kyivpost.com/post/94109"
+   ],
+   [
+    "The National: Sudan's government claims major RSF offensive thwarted",
+    "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/"
+   ],
+   [
+    "Al Jazeera: Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
+    "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+   ],
+   [
+    "Al Jazeera: Sheikh Hasina denied entry into Bangladesh",
+    "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+   ],
+   [
+    "The Wire: India says Hasina chose to return of her own free will, Dhaka calls it a 'sinister drama'",
+    "https://thewire.in/south-asia/india-says-hasina-chose-to-return-of-her-own-free-will-dhaka-calls-it-a-sinister-drama"
+   ],
+   [
+    "BusinessWorld: Hasina says Bangladesh barred her entry as clashes kill seven",
+    "https://bworldonline.com/world/2026/12/29/803702/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven/"
+   ],
+   [
+    "Saudi Gazette: Blasts rock Beirut suburbs as Hezbollah mourns commander",
+    "https://saudigazette.com.sa/article/667268/world/blasts-rock-beirut-suburbs-as-hezbollah-mourns-commander-killed-in-israeli-strike"
+   ],
+   [
+    "Jerusalem Post / Reuters: IDF denies attacking Beirut",
+    "https://www.jpost.com/israel-news/defense-news/article-919538"
+   ],
+   [
+    "UN News: General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+    "https://news.un.org/en/story/2026/12/1169065"
+   ],
+   [
+    "Council on Foreign Relations: The UN's leadership deadlock",
+    "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+   ],
+   [
+    "IOL: At least 21 dead in Cameroon stadium crush",
+    "https://iol.co.za/news/world/2026-12-28-at-least-21-dead-in-cameroon-stadium-crush-ahead-of-tiakola-concert/"
+   ],
+   [
+    "Euronews: Cameroon death toll rises to 21 after crowd crush",
+    "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert"
+   ],
+   [
+    "The Journal: EU states, except one, issue joint statement on Cuba strikes",
+    "https://www.thejournal.ie/eu-statement-on-cuba-british-government-7270730-Dec2026/"
+   ],
+   [
+    "EUalive: Slovakia refuses to join EU statement on Cuba",
+    "https://eualive.net/slovakia-refuses-to-join-eu-statement-on-u-s-strikes-against-cuba-blocking-full-consensus/"
+   ],
+   [
+    "Euronews: Slovak PM Fico criticises EU sanctions as he meets Putin",
+    "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+   ],
+   [
+    "RBC-Ukraine: What Fico told Putin in Moscow",
+    "https://newsukraine.rbc.ua/news/fico-tells-putin-that-eu-and-russia-cannot-1798468623.html"
+   ],
+   [
+    "Euronews: Putin blames Finland missile incursion on 'technical malfunction'",
+    "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
+   ],
+   [
+    "Time: Finnish president on the downed missile",
+    "https://time.com/article/2026/12/25/finland-russia-missile/"
+   ],
+   [
+    "LBC: NATO to strengthen defences after Finland airspace violation",
+    "https://www.lbc.co.uk/article/nato-strengthen-defences-finland-airspace-violation-5Hjdptd_2/"
+   ],
+   [
+    "PBS NewsHour: European nations report drone crashes and incursions",
+    "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+   ],
+   [
+    "Al Jazeera: Serbia elects student-backed professor as president",
+    "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+   ],
+   [
+    "PBS NewsHour: Saicic wins Serbia's presidential election",
+    "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+   ],
+   [
+    "Al Jazeera: Belgian government collapses as king accepts resignation",
+    "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+   ],
+   [
+    "Al Jazeera: Building collapse in western Germany",
+    "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+   ],
+   [
+    "Euronews: The elections that could shake markets in 2027",
+    "https://www.euronews.com/2026/12/28/the-elections-and-political-battles-that-could-shake-markets-in-2027"
+   ],
+   [
+    "Politis: Le Pen leads French presidential poll",
+    "https://en.politis.com.cy/news/world/1087702/le-pen-leads-french-presidential-poll-as-run-off-race-tightens"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "title": "December 28, 2026: US strikes Cuba; Iran sets conditions for talks",
+  "summary": "The United States strikes a military site in Havana, Iran says it won't negotiate unless sanctions and the naval blockade are lifted, and the deep dive looks at North America.",
+  "file": "sm-morning-world-briefing-2026-12-28-v2.mp3",
+  "page": "2026-12-28.html",
+  "guid": "sm-morning-world-briefing-2026-12-28",
+  "bytes": 5388525,
+  "duration": 449,
+  "pubDate": "Mon, 28 Dec 2026 05:00:00 -0600",
+  "sources": [
+   [
+    "Al Jazeera: Trump says US launched strike against Cuba",
+    "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   ],
+   [
+    "ABC News (Australia): US launches 'precision strike' against Cuba",
+    "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   ],
+   [
+    "NBC 6 South Florida: Díaz-Canel responds to US strike",
+    "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/"
+   ],
+   [
+    "Buenos Aires Times / AFP: Cuban president says US attack is 'totally unjustified'",
+    "https://batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml"
+   ],
+   [
+    "Yahoo News: Lawmakers from both parties warn Trump against attacking Cuba",
+    "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
+   ],
+   [
+    "Axios: Republicans divided over Trump's Cuba strikes and war powers",
+    "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+   ],
+   [
+    "Nacionale: Is the US at war with Cuba? What happens next",
+    "https://www.nacionale.com/en/articles/is-us-at-war-with-cuba-havana-strike-limited-no-declaration-of-war-what-happens-next"
+   ],
+   [
+    "Devdiscourse / Reuters: Mexico's Sheinbaum voices 'firm opposition' to US attack on Cuba",
+    "https://www.devdiscourse.com/article/international/4026224-mexicos-sheinbaum-voices-firm-opposition-to-us-attack-on-cuba"
+   ],
+   [
+    "Business Recorder / AFP: Canada FM calls on US and Cuba to 'respect' sovereignty",
+    "https://www.brecorder.com/news/40455630/canada-fm-calls-on-us-and-cuba-to-respect-sovereignty"
+   ],
+   [
+    "Lethbridge Herald / Canadian Press: In the news today, December 28",
+    "https://lethbridgeherald.com/news/national-news/2026/12/28/in-the-news-today-u-s-strikes-on-cuba-quebec-snow-warning-rebuilding-the-ndp/"
+   ],
+   [
+    "OPB / NPR: Democrats win full control of Congress",
+    "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+   ],
+   [
+    "Arab News / Reuters: Iran says no talks with US unless sanctions lifted, naval blockade ended",
+    "https://www.arabnews.com/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-3017976"
+   ],
+   [
+    "Gulf News: US/Israel-Iran war, 10 things to know (Dec. 28)",
+    "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
+   ],
+   [
+    "Khaleej Times: Middle East live updates, December 28",
+    "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026"
+   ],
+   [
+    "CBS News: Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends",
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+   ],
+   [
+    "Al Jazeera: Russia launches blitz on Ukraine before ceasefire",
+    "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+   ],
+   [
+    "TASS: Russia prepares for New Year ceasefire, Peskov",
+    "https://tass.com/politics/2241763"
+   ],
+   [
+    "Kathmandu Post / Daily Star: Hasina turned back from Petrapole",
+    "https://kathmandupost.com/world/2026/12/28/hasina-turned-back-from-petrapole-after-being-denied-entry-into-bangladesh"
+   ],
+   [
+    "Daily Sun: Hasina fails to return, turns back from Petrapole",
+    "https://www.daily-sun.com/bangladesh/917055"
+   ],
+   [
+    "The Star / Bloomberg: Bangladesh calls in army as violence flares",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/28/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return"
+   ],
+   [
+    "Al Jazeera: Sudan says army clashing with RSF fighters who crossed from Ethiopia",
+    "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+   ],
+   [
+    "Euronews via AOL: Sudan declares Ethiopia an 'aggressor state'",
+    "https://www.aol.co.uk/articles/sudan-declares-ethiopia-aggressor-state-203854000.html"
+   ],
+   [
+    "Sudan Tribune: Six countries voice alarm over RSF border crossings",
+    "https://sudantribune.com/article/322807"
+   ],
+   [
+    "Times of Israel: Liveblog, December 27",
+    "https://www.timesofisrael.com/liveblog-december-27-2026/"
+   ],
+   [
+    "Gadi Eisenkot (Wikipedia)",
+    "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+   ],
+   [
+    "Euronews: Saicic wins Serbian presidency",
+    "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+   ],
+   [
+    "RFE/RL: Saicic declares victory in Serbia's presidential election",
+    "https://www.rferl.org/a/serbia-presidential-election-explosions-vucic-protests/33928622.html"
+   ],
+   [
+    "Al Jazeera / AP: Ebola cases soar to 14,000 in DR Congo",
+    "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+   ],
+   [
+    "CBS News: Trump won't sign chip export bill but will allow it to move forward",
+    "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+   ],
+   [
+    "CTV News / AP: Trump won't sign chips export control bill",
+    "https://www.ctvnews.ca/business/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+   ],
+   [
+    "StockAnalysis: China threatens countermeasures as trade truce nears January 10 expiry",
+    "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+   ],
+   [
+    "Medical Daily: North American trade review stretching into 2027",
+    "https://www.medicaldaily.com/usmca-review-2027-farmers-mexico-canada-trade-482820"
+   ],
+   [
+    "Weather.com: East Coast storm to become bomb cyclone",
+    "https://weather.com/2026/12/28/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+   ],
+   [
+    "USA Today via Yahoo: Nor'easter slams East Coast",
+    "https://www.yahoo.com/news/weather-news/articles/noreaster-slams-east-coast-causing-120904070.html"
+   ]
+  ]
+ }
+]
